@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LingoSend – Privacy Policy</title>
+    <meta
+      name="description"
+      content="LingoSend privacy policy: messages are translated on your device and message text is used only for translation; network requests are limited to optional Polar license checks, and Polar processes Pro payments as merchant of record."
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #0f172a;
+        --body: #334155;
+        --muted: #64748b;
+        --line: #e2e8f0;
+        --brand: #0a66c2;
+        --violet: #5b21b6;
+        --soft: #f5f8ff;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background:
+          radial-gradient(60% 40% at 100% 0%, rgba(99, 102, 241, 0.12) 0%, transparent 60%),
+          radial-gradient(50% 35% at 0% 0%, rgba(10, 102, 194, 0.1) 0%, transparent 60%),
+          #f6f8fc;
+        color: var(--body);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      .page {
+        width: min(820px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 40px 0 56px;
+      }
+      header.hero {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 26px;
+      }
+      .mark {
+        flex: 0 0 auto;
+        width: 48px;
+        height: 48px;
+        border-radius: 13px;
+        box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28);
+      }
+      .wordmark {
+        margin: 0;
+        color: var(--ink);
+        font-size: 24px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        line-height: 1.1;
+      }
+      .tagline {
+        margin: 3px 0 0;
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 600;
+      }
+      main {
+        padding: 34px 38px 38px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: #ffffff;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      }
+      h1 {
+        margin: 0 0 6px;
+        color: var(--ink);
+        font-size: 32px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        line-height: 1.15;
+      }
+      .meta {
+        margin: 0 0 24px;
+        color: var(--muted);
+        font-size: 13.5px;
+      }
+      .summary {
+        margin: 0 0 28px;
+        padding: 18px 20px;
+        border: 1px solid #dbe7fb;
+        border-radius: 12px;
+        background: var(--soft);
+      }
+      .summary p {
+        margin: 0 0 8px;
+        color: var(--ink);
+        font-weight: 600;
+      }
+      .summary ul {
+        margin: 0;
+        padding-left: 20px;
+        color: var(--body);
+      }
+      .summary li + li {
+        margin-top: 4px;
+      }
+      h2 {
+        margin: 30px 0 10px;
+        color: var(--ink);
+        font-size: 19px;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+        line-height: 1.3;
+      }
+      h3 {
+        margin: 20px 0 6px;
+        color: var(--ink);
+        font-size: 15.5px;
+        font-weight: 700;
+      }
+      p {
+        margin: 0 0 12px;
+      }
+      ul {
+        margin: 0 0 14px;
+        padding-left: 22px;
+      }
+      li + li {
+        margin-top: 5px;
+      }
+      a {
+        color: #1d4ed8;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 2px;
+      }
+      a:hover {
+        color: var(--violet);
+      }
+      code {
+        padding: 1px 5px;
+        border-radius: 5px;
+        background: #f1f5f9;
+        color: #1e293b;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.88em;
+      }
+      .table-wrap {
+        margin: 0 0 16px;
+        overflow-x: auto;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14.5px;
+      }
+      th,
+      td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--line);
+        text-align: left;
+        vertical-align: top;
+      }
+      th {
+        background: #f8fafc;
+        color: var(--ink);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      .note {
+        margin: 22px 0 0;
+        padding: 13px 16px;
+        border-left: 3px solid var(--brand);
+        border-radius: 0 8px 8px 0;
+        background: #f8fafc;
+        color: #475569;
+        font-size: 14px;
+      }
+      .placeholder {
+        color: #b45309;
+      }
+      footer {
+        margin-top: 24px;
+        color: var(--muted);
+        font-size: 12.5px;
+        text-align: center;
+      }
+      footer p {
+        margin: 0 0 4px;
+      }
+      @media (max-width: 620px) {
+        .page {
+          padding-top: 24px;
+        }
+        main {
+          padding: 24px 20px 28px;
+          border-radius: 14px;
+        }
+        h1 {
+          font-size: 27px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="LingoSend logo">
+          <defs>
+            <linearGradient id="ls-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#0a66c2" />
+              <stop offset="0.55" stop-color="#3b5bdb" />
+              <stop offset="1" stop-color="#6d28d9" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="16" fill="url(#ls-bg)" />
+          <path
+            d="M20 19h24a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H33l-8 6v-6h-5a6 6 0 0 1-6-6V25a6 6 0 0 1 6-6Z"
+            fill="#ffffff"
+            fill-opacity="0.16"
+            stroke="#ffffff"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M25 27h13m0 0-3.4-3.4M38 27l-3.4 3.4M39 35H26m0 0 3.4-3.4M26 35l3.4 3.4"
+            fill="none"
+            stroke="#ffffff"
+            stroke-width="2.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <div>
+          <p class="wordmark">LingoSend</p>
+          <p class="tagline">On-device message translator</p>
+        </div>
+      </header>
+
+      <main>
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          <strong>Effective date:</strong> December 22, 2026 &nbsp;·&nbsp;
+          <strong>Applies to:</strong> LingoSend – Message Translator, version 1.1.0 and later
+        </p>
+
+        <div class="summary">
+          <p>The short version</p>
+          <ul>
+            <li>
+              <strong>Your messages stay on your device.</strong> Message text is translated locally
+              by your browser's built-in translation features and is used only to provide the
+              translation you request. LingoSend has no servers and does not send your message text
+              to the developer, to Polar, or to any third party.
+            </li>
+            <li>
+              <strong>The extension contains in-app purchases.</strong> Pro is an optional paid plan
+              sold through <strong>Polar</strong>, which acts as merchant of record and processes
+              payments, invoices, refunds, and chargebacks on its own checkout and customer-portal
+              pages. LingoSend never receives or stores your card details, billing address, email
+              address, or Polar credentials.
+            </li>
+            <li>
+              <strong>The only network requests are license checks.</strong> If you activate or use a
+              Pro license, the extension's background service worker contacts Polar's license-key API
+              to activate, validate, or deactivate that license. There are no analytics, ads, trackers,
+              crash reports, or remote logs.
+            </li>
+            <li>
+              <strong>Local data is small and specific:</strong> your target language, your Pro
+              license record (the license key and the activation/validation status reported by
+              Polar), and a daily counter of free translates.
+              No payment details, email address, or message content is saved. Of your purchase and
+              license data, only the license key and its activation/validation status are stored
+              locally.
+            </li>
+          </ul>
+        </div>
+
+        <h2>1. Data the extension processes</h2>
+
+        <h3>Message text</h3>
+        <p>
+          When you click <strong>Translate</strong>, LingoSend reads the text in the LinkedIn
+          composer you are using and passes it to Chrome's built-in <code>LanguageDetector</code> and
+          <code>Translator</code> APIs, which run on your device. The translated result is written
+          back into that composer so you can review it.
+        </p>
+        <ul>
+          <li>
+            Message text is processed <strong>only</strong> on your device, in the browser tab where
+            you are writing.
+          </li>
+          <li>
+            Message text is <strong>not</strong> transmitted to the developer, to LingoSend servers
+            (there are none), to Polar, or to any third-party translation service.
+          </li>
+          <li>
+            Message text is <strong>not</strong> stored by LingoSend, not logged, and not used for
+            any other purpose. It is used <strong>only</strong> to translate the draft you asked to
+            translate and to insert the translation back into the composer for you to review and
+            send, consistent with the Chrome Web Store Limited Use requirements.
+          </li>
+          <li>
+            The content script sends only a "may I translate?" request to the extension's background
+            service worker before translating. That request contains no message text.
+          </li>
+          <li>
+            Nothing is sent to LinkedIn until you press LinkedIn's own <strong>Send</strong> button
+            in the composer.
+            LingoSend never sends messages for you. You review and press Send yourself.
+            When you send a message, it is delivered through LinkedIn in the normal way and is
+            subject to LinkedIn's own terms and privacy policy.
+          </li>
+        </ul>
+
+        <h3>Preferences</h3>
+        <p>LingoSend saves the following setting:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Setting</th>
+                <th scope="col">Example</th>
+                <th scope="col">Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Target language</td>
+                <td><code>es</code> (Spanish)</td>
+                <td>The language you want your outgoing message translated into</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          These preferences are stored with <code>chrome.storage.sync</code> under the key
+          <code>lingosendSettings</code>. If sync storage is unavailable (for example, in some
+          managed browser profiles), LingoSend falls back to <code>chrome.storage.local</code>.
+          When you are signed in to Chrome, Chrome may sync these preferences between your devices
+          under Google's terms. They contain no message content and no personal identifiers.
+        </p>
+
+        <h3>License and usage data</h3>
+        <p>
+          If you use a license key or the free plan, LingoSend stores the following in
+          <code>chrome.storage.local</code> on your device:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Storage key</th>
+                <th scope="col">Fields</th>
+                <th scope="col">Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>lingosendLicense</code></td>
+                <td>
+                  <code>key</code> (the license key you entered), <code>activationId</code> (the
+                  activation ID returned by Polar, or <code>null</code>), <code>status</code> (the
+                  last license/activation status, including a local denial status when access was
+                  denied), <code>expiresAt</code> (a fixed license expiry reported by Polar, or
+                  <code>null</code>), <code>checkedAt</code> (last validation or denial time),
+                  <code>renewsAt</code> (next renewal date when Polar reports a renewing
+                  subscription, or <code>null</code>), <code>endsAt</code> (scheduled end date when
+                  Polar reports a cancelled or ending subscription, or <code>null</code>),
+                  <code>cancelAtPeriodEnd</code> (whether the subscription is set to cancel at
+                  period end), <code>deniedReason</code> (reason for a definitive denial such as
+                  revoked/refunded, disabled, inactive, or expired, or <code>null</code>)
+                </td>
+                <td>
+                  Keeps you signed in to Pro on this device, supports the offline grace period, lets
+                  the popup show only a masked key (last four characters) and renewal/end/expiry
+                  context when Polar provides it, and prevents offline grace from restoring Pro
+                  after a definitive revocation or refund
+                </td>
+              </tr>
+              <tr>
+                <td><code>lingosendDailyUsage</code></td>
+                <td>
+                  <code>date</code> (your local calendar date, <code>YYYY-MM-DD</code>),
+                  <code>count</code> (number of translate actions today)
+                </td>
+                <td>Enforces the free plan's daily allowance and resets it at local midnight</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Of your purchase and license data, <strong>only the license key and the
+          activation/validation status</strong> returned by Polar (the fields above) are stored
+          locally. The license record is stored only in local extension storage (not sync). It is
+          removed when you click <strong>Remove license</strong>, clear the extension's storage, or
+          uninstall the extension. If access is denied definitively (for example after a refund or
+          revocation), the denial reason is kept on this record so Pro does not come back during an
+          outage; activating a valid license or removing the license replaces or clears it.
+        </p>
+
+        <h3>Purchases and payment data</h3>
+        <p>
+          LingoSend contains in-app purchases: an optional paid <strong>Pro</strong> plan sold as a
+          subscription or one-time purchase as shown at checkout. <strong>Polar is the merchant of
+          record and processes payments</strong>, invoices, receipts, taxes, refunds, and
+          chargebacks on Polar's checkout and customer-portal pages, which open in a normal browser
+          tab.
+        </p>
+        <p>
+          LingoSend does not see or store your payment card details, billing address, email address,
+          or Polar account credentials. Those pages and the related billing relationship are
+          governed by Polar's own terms and privacy policy. The extension opens the configured
+          Polar checkout or customer portal URL when you choose <strong>Upgrade</strong>,
+          <strong>Resubscribe</strong>, <strong>Manage subscription</strong>, or <strong>Manage
+          devices</strong>; it does not embed a payment form or handle payment data itself.
+        </p>
+
+        <h2>2. Data the extension does not collect</h2>
+        <p>LingoSend does not collect, request, or store:</p>
+        <ul>
+          <li>Message text or message history</li>
+          <li>Names, email addresses, phone numbers, or contact lists</li>
+          <li>Payment card or billing information</li>
+          <li>LinkedIn account credentials or login information</li>
+          <li>Browsing history or activity on other websites</li>
+          <li>Location data</li>
+          <li>Health information</li>
+          <li>Device identifiers or advertising identifiers</li>
+        </ul>
+        <p>
+          LingoSend does not sell data, does not share data with third parties for advertising or
+          marketing, and does not use data for personalized advertising, retargeting,
+          creditworthiness, or lending decisions.
+        </p>
+
+        <h2>3. Permissions</h2>
+        <ul>
+          <li>
+            <strong><code>storage</code></strong> — saves the two preferences above, plus the local
+            license record and daily free-usage counter.
+          </li>
+          <li>
+            <strong>Content script on <code>https://*.linkedin.com/*</code></strong> — adds the
+            LingoSend toolbar to LinkedIn message composers and reads or updates only the composer
+            you are using. The content script runs only in the top-level page
+            (<code>all_frames: false</code>). It never receives your license key.
+          </li>
+          <li>
+            <strong>Host permission for the Polar license API</strong> — a single host permission
+            selected at build time: <code>https://sandbox-api.polar.sh/*</code> for test/sandbox
+            builds, or <code>https://api.polar.sh/*</code> for production builds. It is used only by
+            the background service worker, and only to activate, validate, or deactivate a license
+            key.
+          </li>
+          <li>
+            <strong>Background service worker (<code>background.js</code>)</strong> — performs the
+            Polar license requests, caches your Pro status, and decides whether a translate action is
+            allowed.
+          </li>
+        </ul>
+        <p>LingoSend does not request access to any other website.</p>
+
+        <h2>4. Network activity and third parties</h2>
+        <p>
+          The extension code makes network requests only when you activate, validate, or remove a Pro
+          license key. It does not include remote code, analytics SDKs, or third-party scripts.
+        </p>
+        <p>
+          When the background service worker contacts Polar's license-key API, it sends only your
+          license key, the LingoSend Polar organization ID, the License Keys benefit ID, the device
+          activation ID (when one exists), and the constant device label
+          <code>LingoSend Chrome</code>. It does <strong>not</strong> send message text, LinkedIn page
+          content, browsing activity, or any account credentials. No API access token or secret is
+          included in the extension. Like any internet request, Polar receives standard connection
+          data such as your IP address. Polar's responses may include your license/activation
+          status, expiry, and (when available) subscription renewal/end dates, which LingoSend stores
+          locally as described above.
+        </p>
+        <p>
+          The extension relies on Chrome's built-in on-device AI features. Chrome may download the
+          language-detection and translation models it needs from Google's servers the first time a
+          language is used. Those model downloads are handled by Chrome under Google's terms and
+          privacy policy; LingoSend does not control them and does not send your message text to
+          Google for translation.
+        </p>
+        <p>Third parties involved when you use the extension:</p>
+        <ul>
+          <li>
+            <strong>LinkedIn</strong> — you use LinkedIn under LinkedIn's own User Agreement and
+            Privacy Policy. Messages you choose to send are delivered through LinkedIn.
+          </li>
+          <li>
+            <strong>Google Chrome</strong> — provides the built-in on-device translation APIs, model
+            downloads, and optional preference sync under Google's terms.
+          </li>
+          <li>
+            <strong>Polar</strong> (<code>polar.sh</code>) — acts as merchant of record, processes
+            payments, invoices, receipts, refunds, and chargebacks, and provides the customer portal
+            for Pro subscriptions and license activations. Polar's handling of your data is described
+            in the
+            <a href="https://polar.sh/legal/privacy" rel="noopener noreferrer">Polar Privacy Policy</a>.
+            Test builds use Polar's separate sandbox environment and do not involve real payments.
+          </li>
+        </ul>
+        <p>
+          LingoSend is not affiliated with, endorsed by, or sponsored by LinkedIn Corporation, Google
+          LLC, or Polar Software, Inc.
+        </p>
+
+        <h2>5. Data retention and deletion</h2>
+        <p>
+          LingoSend keeps no message data, so there is nothing to delete. Preferences remain in
+          extension storage until you change them, clear the extension's storage, or uninstall the
+          extension. If preferences were synced through your Google account, Chrome manages that
+          synced data; removing it from Chrome sync is done through your Google account settings.
+        </p>
+        <p>
+          The local license record and daily usage counter stay in <code>chrome.storage.local</code>
+          until you click <strong>Remove license</strong>, clear the extension's storage, or uninstall
+          the extension. Removing a license also asks Polar to deactivate this device so the
+          activation slot is released; if Polar cannot be reached, the local record is still deleted.
+          Activation, validation, deactivation, subscription, payment, and refund records are kept by
+          Polar under the
+          <a href="https://polar.sh/legal/privacy" rel="noopener noreferrer">Polar Privacy Policy</a>
+          — for example, to track how many devices a license is active on and to meet billing and tax
+          obligations.
+        </p>
+
+        <h2>6. Children's privacy</h2>
+        <p>
+          LingoSend is not directed to children under 13 and does not knowingly collect personal
+          information from children.
+        </p>
+
+        <h2>7. Changes to this policy</h2>
+        <p>
+          If this policy changes, the updated version will be published on this page with a new
+          effective date and noted in the project changelog.
+        </p>
+        <p>
+          This version (effective December 22, 2026) removes the optional one-click send preference
+          from local settings. Any previously stored preference is ignored and dropped the next time
+          settings are saved.
+        </p>
+
+        <h2>8. Contact</h2>
+        <p>
+          Questions about this policy or LingoSend's privacy practices:
+          <br />
+          <strong>Email:</strong>
+          <a href="mailto:lingosend.support@example.com">lingosend.support@example.com</a>
+          <span class="placeholder">(placeholder — replace with the publisher's real contact address before publishing)</span>
+        </p>
+        <p class="note">
+          <strong>Publisher note:</strong> before publishing this page, replace the placeholder
+          email address above and the <code>https://example.com/lingosend</code> homepage URL in the
+          manifest with your real contact details. Host this file at a public HTTPS URL and enter
+          that URL in the Chrome Web Store privacy practices form.
+        </p>
+      </main>
+
+      <footer>
+        <p>LingoSend – Message Translator · Privacy Policy · Effective December 22, 2026</p>
+        <p>Not affiliated with or endorsed by LinkedIn.</p>
+      </footer>
+    </div>
+  </body>
+</html>
